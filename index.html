@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Era dos Clássicos Chevrolet - Anos 90</title>
+    <style>
+        :root {
+            --primary-color: #d4af37;
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #e0e0e0;
+            --text-muted: #a0a0a0;
+            --border-color: #333333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .car-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .car-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        .car-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        .price-tag {
+            background-color: rgba(212, 175, 55, 0.1);
+            color: var(--primary-color);
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            display: inline-block;
+            font-size: 0.95rem;
+        }
+
+        .specs-list {
+            list-style: none;
+            margin-bottom: 15px;
+        }
+
+        .specs-list li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: var(--text-color);
+        }
+
+        .specs-list strong {
+            color: var(--text-muted);
+        }
+
+        .feature-box {
+            background-color: #262626;
+            border-left: 4px solid var(--primary-color);
+            padding: 10px 12px;
+            font-size: 0.88rem;
+            border-radius: 0 6px 6px 0;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Era dos Clássicos Chevrolet</h1>
+        <p>Os maiores ícones automotivos da marca nos anos 90</p>
+    </header>
+
+    <main class="container">
+
+        <!-- 1. Opala -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">1. Opala Diplomata SE 4.1 (1992)</h2>
+                <div class="price-tag">💰 R$ 70.000 a R$ 95.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 4.1L Longitudinal (6 cil) | 121 cv | 29,0 kgfm</li>
+                    <li><strong>Consumo:</strong> 5,5 km/l (C) | 8,2 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 421 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Direção hidráulica progressiva e interior em veludo navalhado.
+            </div>
+        </article>
+
+        <!-- 2. Omega -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">2. Omega CD 4.1 (1998)</h2>
+                <div class="price-tag">💰 R$ 45.000 a R$ 75.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 4.1L Longitudinal (6 cil) | 168 cv | 29,1 kgfm</li>
+                    <li><strong>Consumo:</strong> 6,0 km/l (C) | 9,5 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 520 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Painel digital, computador de bordo e teto solar elétrico.
+            </div>
+        </article>
+
+        <!-- 3. Suprema -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">3. Suprema CD 3.0 (1994)</h2>
+                <div class="price-tag">💰 R$ 40.000 a R$ 65.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 3.0L Longitudinal (6 cil) | 165 cv | 23,4 kgfm</li>
+                    <li><strong>Consumo:</strong> 6,5 km/l (C) | 10,0 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 540 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Suspensão traseira niveladora automática e amplo espaço interno.
+            </div>
+        </article>
+
+        <!-- 4. Vectra -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">4. Vectra GSi 2.0 16V (1995)</h2>
+                <div class="price-tag">💰 R$ 50.000 a R$ 80.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 2.0L Transversal (C20XE) | 150 cv | 19,6 kgfm</li>
+                    <li><strong>Consumo:</strong> 8,5 km/l (C) | 12,5 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 388 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Bancos Recaro, freios ABS de série e kit aerodinâmico exclusivo.
+            </div>
+        </article>
+
+        <!-- 5. Calibra -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">5. Calibra 2.0 16V (1994)</h2>
+                <div class="price-tag">💰 R$ 55.000 a R$ 85.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 2.0L Transversal (C20XE) | 150 cv | 19,6 kgfm</li>
+                    <li><strong>Consumo:</strong> 8,5 km/l (C) | 12,8 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 300 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Aerodinâmica recorde (Cx 0,26) e design cupê importado.
+            </div>
+        </article>
+
+        <!-- 6. Monza -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">6. Monza Classic SE 2.0 (1993)</h2>
+                <div class="price-tag">💰 R$ 30.000 a R$ 50.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 2.0L Transversal (4 cil) | 116 cv | 17,3 kgfm</li>
+                    <li><strong>Consumo:</strong> 8,0 km/l (C) | 11,5 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 448 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Painel digital estilo aeronáutico e ar-condicionado de alta eficiência.
+            </div>
+        </article>
+
+        <!-- 7. Kadett -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">7. Kadett GSi 2.0 (1994)</h2>
+                <div class="price-tag">💰 R$ 35.000 a R$ 60.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 2.0L Transversal (4 cil) | 121 cv | 17,6 kgfm</li>
+                    <li><strong>Consumo:</strong> 7,8 km/l (C) | 11,2 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 390 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Painel digital, bancos Recaro e suspensão pneumática traseira.
+            </div>
+        </article>
+
+        <!-- 8. Corsa -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">8. Corsa GSi 1.6 16V (1995)</h2>
+                <div class="price-tag">💰 R$ 40.000 a R$ 65.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 1.6L Transversal (Ecotec) | 108 cv | 14,8 kgfm</li>
+                    <li><strong>Consumo:</strong> 9,5 km/l (C) | 13,0 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 240 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Teto solar manual, kit aerodinâmico esportivo e bancos Recaro.
+            </div>
+        </article>
+
+        <!-- 9. Chevette -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">9. Chevette DL 1.6 (1993)</h2>
+                <div class="price-tag">💰 R$ 20.000 a R$ 38.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 1.6L Longitudinal (4 cil) | 73 cv | 12,6 kgfm</li>
+                    <li><strong>Consumo:</strong> 8,2 km/l (C) | 11,0 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 323 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Tração traseira clássica e painel de instrumentos com contagiros.
+            </div>
+        </article>
+
+        <!-- 10. Astra -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">10. Astra GSi 2.0 16V (1999)</h2>
+                <div class="price-tag">💰 R$ 30.000 a R$ 48.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 2.0L Transversal (4 cil) | 136 cv | 19,2 kgfm</li>
+                    <li><strong>Consumo:</strong> 8,0 km/l (C) | 11,8 km/l (E)</li>
+                    <li><strong>Porta-Malas:</strong> 370 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Teto solar elétrico, piloto automático e freios a disco nas 4 rodas.
+            </div>
+        </article>
+
+        <!-- 11. S10 -->
+        <article class="car-card">
+            <div>
+                <h2 class="car-title">11. S10 Executive 4.3 V6 (1999)</h2>
+                <div class="price-tag">💰 R$ 40.000 a R$ 65.000</div>
+                <ul class="specs-list">
+                    <li><strong>Motor:</strong> 4.3L Longitudinal (V6 Vortec) | 180 cv | 34,7 kgfm</li>
+                    <li><strong>Consumo:</strong> 5,0 km/l (C) | 8,5 km/l (E)</li>
+                    <li><strong>Caçamba:</strong> 860 Litros</li>
+                </ul>
+            </div>
+            <div class="feature-box">
+                🛡️ <strong>Destaque:</strong> Tração 4x4 elétrica e bancos em couro com ajuste elétrico.
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; Garagem dos Clássicos - Guia de Automóveis Chevrolet anos 90</p>
+    </footer>
+
+</body>
+</html>
